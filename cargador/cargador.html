@@ -6,7 +6,7 @@
 <!--
   Cargador de «Material egokitua». Se instala una vez en la cuenta de Claude de cada profesor.
   Lee la versión vigente desde latest.js (repositorio BideberriBHI/JPP-egokitzapenak, rama main)
-  y carga esa versión de la herramienta (vX.Y/app.js, etiqueta vX.Y) a través de jsDelivr.
+  y carga esa versión de la herramienta (vX.Y/app.js, rama main) a través de jsDelivr.
   Para actualizar la herramienta no hace falta reinstalar nada: basta con cambiar latest.js.
 -->
 <style>
@@ -25,7 +25,7 @@ body{background:#fff;color:#111;font:16px/1.5 Arial,Helvetica,sans-serif;max-wid
     var estado = document.getElementById('estado');
     if (!v) { estado.textContent = 'No se pudo leer la versión vigente (latest.js).'; return; }
     var s = document.createElement('script');
-    s.src = 'https://cdn.jsdelivr.net/gh/BideberriBHI/JPP-egokitzapenak@' + v + '/' + v + '/app.js';
+    s.src = 'https://cdn.jsdelivr.net/gh/BideberriBHI/JPP-egokitzapenak@main/' + v + '/app.js';
     s.onerror = function () { estado.textContent = 'No se pudo cargar la herramienta (' + v + ').'; };
     s.onload = function () { estado.textContent = 'Herramienta ' + v + ' cargada.'; };
     document.body.appendChild(s);
