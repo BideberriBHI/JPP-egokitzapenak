@@ -11,8 +11,8 @@ su página «cargador» lee desde aquí la versión vigente.
 ## Cómo publicar una versión nueva
 1. Crear la carpeta `vX.Y/` con su `app.js`. No modificar las versiones anteriores.
 2. Cambiar `latest.js` a la nueva versión.
-3. Hacer commit y etiqueta `vX.Y`.
-4. Comprobar que `cdn.jsdelivr.net/gh/USUARIO/REPO@main/latest.js` devuelve la versión nueva.
+3. Hacer commit en `main`.
+4. Comprobar que `cdn.jsdelivr.net/gh/BideberriBHI/JPP-egokitzapenak@main/latest.js` devuelve la versión nueva.
    Si devuelve la antigua, purgar la caché en `purge.jsdelivr.net` (no verificado aquí).
 
 ## Pendiente de verificar
