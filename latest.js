@@ -1,1 +1,1 @@
-window.EGOKI_VERSION = "v1.25";
+window.EGOKI_VERSION = "v1.26";
